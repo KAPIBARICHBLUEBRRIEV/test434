@@ -1,0 +1,12 @@
+{
+  "target": "main",
+  "slot": 2,
+  "next": "C02",
+  "pending": [],
+  "last": {},
+  "v2": {
+    "version": 2,
+    "streak": 0,
+    "coverage": {}
+  }
+}

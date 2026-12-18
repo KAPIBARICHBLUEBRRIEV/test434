@@ -1,0 +1,28 @@
+{
+  "repo": "KAPIBARICHBLUEBRRIEV/test434",
+  "branch": "main",
+  "slots": 2,
+  "components": [
+    [
+      "C01",
+      "Packages/manifest.json",
+      "Совместимость Unity и зависимостей: манифест и lock"
+    ],
+    [
+      "C02",
+      "Assets/Task1/Task1Scene.unity",
+      "Ссылки сцены, объекты, конфигурация и реальные сценарии"
+    ],
+    [
+      "C03",
+      "Assets/InputSystem_Actions.inputactions",
+      "Контракт входных действий и привязки"
+    ],
+    [
+      "C04",
+      "ProjectSettings/ProjectVersion.txt",
+      "Воспроизводимость редактора и сборки"
+    ]
+  ],
+  "inventory": "initial seed from verified paths; expand by responsibilities, not assumed features"
+}
